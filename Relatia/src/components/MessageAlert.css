@@ -1,0 +1,69 @@
+.custom-message-bg .p-message {
+  background: #fff !important;
+  color: #222 !important;
+  border-radius: 10px;
+  border-width: 2px !important;
+  box-shadow: 0 4px 16px rgba(34,34,34,0.08);
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  font-size: 1.15rem;
+  padding: 1.2rem 2rem !important;
+  margin-bottom: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.custom-message-bg .p-message-icon {
+  font-size: 2rem !important;
+  margin-right: 1.2rem !important;
+  margin-left: 0.2rem !important;
+  vertical-align: middle;
+  opacity: 0.95;
+}
+
+.custom-message-bg .p-message-success {
+  border-color: #22c55e !important;
+  background: linear-gradient(90deg, #e6fff2 0%, #fff 100%) !important;
+}
+
+.custom-message-bg .p-message-success .p-message-icon {
+  color: #22c55e !important;
+}
+
+.custom-message-bg .p-message-error {
+  border-color: #ef4444 !important;
+  background: linear-gradient(90deg, #ffeaea 0%, #fff 100%) !important;
+}
+
+.custom-message-bg .p-message-error .p-message-icon {
+  color: #ef4444 !important;
+}
+
+.custom-message-bg .p-message-info {
+  border-color: #3b82f6 !important;
+  background: linear-gradient(90deg, #eaf4ff 0%, #fff 100%) !important;
+}
+
+.custom-message-bg .p-message-info .p-message-icon {
+  color: #3b82f6 !important;
+}
+
+.custom-message-bg .p-message-warn {
+  border-color: #f59e42 !important;
+  background: linear-gradient(90deg, #fff7ea 0%, #fff 100%) !important;
+}
+
+.custom-message-bg .p-message-warn .p-message-icon {
+  color: #f59e42 !important;
+}
+
+.custom-message-bg .p-message-summary {
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+  letter-spacing: 0.04em;
+}
+
+.custom-message-bg .p-message-detail {
+  margin-left: 0.5rem;
+  font-size: 1.08rem;
+}
